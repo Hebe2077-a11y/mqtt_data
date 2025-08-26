@@ -1,0 +1,14 @@
+/dog.py
+/dog_tables.py
+/dog_vitals_analysis.png
+/dog_vitals_combined.png
+/dog_vitals_data.json
+/error_data.log
+/init_log.log
+/mqtt_collector.log
+/mqtt_data.py
+/mqtt_initial.py
+/mqtt_monitor.log
+/sensor_data.log
+/system_initialized.flag
+/vitals_data.json
